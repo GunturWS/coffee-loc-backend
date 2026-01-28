@@ -1,0 +1,10 @@
+DROP TABLE IF EXISTS coffee_shop_coffee_types;
+DROP TABLE IF EXISTS coffee_types;
+DROP TABLE IF EXISTS coffee_shop_tags;
+DROP TABLE IF EXISTS tags;
+DROP TABLE IF EXISTS coffee_shop_amenities;
+DROP TABLE IF EXISTS amenities;
+DROP TABLE IF EXISTS opening_hours;
+DROP TABLE IF EXISTS coffee_shop_images;
+DROP TABLE IF EXISTS coffee_shops;
+DROP TABLE IF EXISTS migrations;
